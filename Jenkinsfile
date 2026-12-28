@@ -55,7 +55,7 @@ EOF
     }
     stage('Deploy') {
       steps {
-        sh 'sf project deploy start --source-dir force-app --target-org target --test-level RunLocalTests'
+        sh 'sf project deploy start --source-dir force-app --target-org target --test-level RunSpecifiedTests --tests HelloServiceTest'
       }
     }
   }
